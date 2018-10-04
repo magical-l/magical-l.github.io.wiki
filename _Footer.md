@@ -1,1 +1,1 @@
-this is footer
+这是页脚
